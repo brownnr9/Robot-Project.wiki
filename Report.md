@@ -21,5 +21,6 @@ https://github.com/user-attachments/assets/f80e2082-b34e-448f-9173-2f8c9d25ba87
 
 
   
-<img width="1668" height="999" alt="Screenshot 2026-05-05 170448" src="https://github.com/user-attachments/assets/9403a9c1-c27b-4db6-9644-4064ec6eb4db" />
+
+<img width="1668" height="907" alt="selfie" src="https://github.com/user-attachments/assets/4de65b01-595c-4144-8b73-806727ce74e5" />
 
