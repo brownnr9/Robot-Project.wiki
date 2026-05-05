@@ -15,6 +15,7 @@ Getting the robot to complete consistent runs through the maze proved to be chal
 
 Before adding the wall following algorithm the robot would veer away from the wall, causing it to lose the wall completely around halfway through the maze. The wall following protocol allows the robot to correct its trajectory. This is especially important after completing a turn because the robot may not turn exactly parallel with the maze wall.
 
+## Demonstration
 
 https://github.com/user-attachments/assets/f80e2082-b34e-448f-9173-2f8c9d25ba87
 
