@@ -14,3 +14,6 @@ In order to follow the wall effectively a p-controller was implemented using rea
 Getting the robot to complete consistent runs through the maze proved to be challenging due to the inconsistencies of the lower quality parts. It was not enough to program the robot to go through the maze without a wall following algorithm.  
 
 Before adding the wall following algorithm the robot would veer away from the wall, causing it to lose the wall completely around halfway through the maze. The wall following protocol allows the robot to correct its trajectory. This is especially important after completing a turn because the robot may not turn exactly parallel with the maze wall.
+  
+<img width="1668" height="999" alt="Screenshot 2026-05-05 170448" src="https://github.com/user-attachments/assets/9403a9c1-c27b-4db6-9644-4064ec6eb4db" />
+
